@@ -39,19 +39,19 @@ export default function Experience() {
                         <div className="md:hidden absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-earth-brown" />
 
                         <div className="grid md:grid-cols-[1fr_2px_1fr] gap-8">
-                            <div className={`text-left md:text-right ${idx % 2 === 1 ? 'md:order-3' : ''}`}>
+                            <div className="text-left md:text-right md:order-1">
                                 <h3 className="text-xl font-bold text-charcoal">{exp.company}</h3>
                                 <p className="text-earth-brown font-serif italic mb-1">{exp.title}</p>
                                 <p className="text-sm text-charcoal/50 uppercase tracking-widest mb-4">{exp.period}</p>
                             </div>
 
                             {/* Desktop center line */}
-                            <div className="hidden md:flex flex-col items-center">
+                            <div className="hidden md:flex flex-col items-center md:order-2">
                                 <div className="w-3 h-3 rounded-full bg-earth-brown"></div>
                                 <div className="w-[1px] bg-warm-grey h-full my-2"></div>
                             </div>
 
-                            <div className={`${idx % 2 === 1 ? 'md:order-1' : ''}`}>
+                            <div className="md:order-3">
                                 <ul className="space-y-2 text-charcoal/80">
                                     {exp.achievements.map((item, i) => (
                                         <li key={i} className="leading-relaxed text-sm">

@@ -29,9 +29,7 @@ export default function About() {
                         Overview
                     </h3>
                     <div className="bg-warm-white p-8 rounded-sm shadow-sm border border-stone-100 h-full flex flex-col justify-center">
-                        <p className="text-lg leading-relaxed mb-4">
-                            I'm a computer science graduate based in <span className="font-semibold text-charcoal">New Jersey</span>.
-                        </p>
+
                         <p className="leading-relaxed">
                             I specialize in building full-stack applications and have a strong foundation in machine learning. I'm passionate about creating software that solves real-world problems with clean code and intuitive design.
                         </p>

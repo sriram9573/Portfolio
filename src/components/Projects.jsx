@@ -4,36 +4,46 @@ import { ExternalLink, Github } from 'lucide-react';
 
 const projects = [
     {
+        title: "GroceryCam",
+        period: "Dec 2024 – Present",
+        tags: ["Next.js", "Firebase", "Gemini API", "Vision API"],
+        description: "Intelligent grocery receipt reader that digitizes items, tracks pantry inventory, and suggests budget-friendly recipes using AI.",
+        link: "https://github.com/sriram9573/GroceryCam"
+    },
+    {
         title: "jobque.ai",
         period: "Aug 2024 – May 2025",
         tags: ["React.js", "Flask", "AWS"],
-        description: "Full-stack job search automation platform with 500+ users and 100+ paid subscribers.",
+        description: "Full-stack job search automation platform featuring automated alerts, Google OAuth, and Stripe payment integration.",
         link: "https://jobque.ai"
     },
     {
         title: "MyReceipes",
         period: "Sep – Dec 2023",
         tags: ["SwiftUI", "Firebase", "RapidAPI"],
-        description: "iOS recipe discovery app with 100+ daily active users and cross-device sync.",
+        description: "iOS recipe discovery app featuring cross-device synchronization and location-based grocery store finder.",
+        link: "https://github.com/sriram9573/MyRecepies"
     },
     {
         title: "SMS Spam Classifier",
         period: "Jan – Feb 2025",
         tags: ["Python", "Streamlit", "ML"],
         description: "ML-powered spam detection comparing Naive Bayes and Logistic Regression models.",
+        link: "https://github.com/sriram9573/sms-spam-classifier"
     },
     {
         title: "Effort Logger V2",
         period: "Sep – Nov 2023",
         tags: ["JavaFX", "MVC"],
         description: "Desktop effort tracking application with modular architecture and real-time logging.",
+        link: "https://github.com/sriram9573/EffortLoggerV2.0"
     }
 ];
 
 export default function Projects() {
     return (
         <Section id="projects" className="bg-warm-grey">
-            <h2 className="text-3xl font-serif font-bold text-center text-charcoal mb-16">Selected Projects</h2>
+            <h2 className="text-3xl font-serif font-bold text-center text-charcoal mb-16">Projects</h2>
 
             <div className="grid md:grid-cols-2 gap-8">
                 {projects.map((project, idx) => (

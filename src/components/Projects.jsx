@@ -8,7 +8,7 @@ const projects = [
         period: "Dec 2024 – Present",
         tags: ["Next.js", "Firebase", "Gemini API", "Vision API"],
         description: "Intelligent grocery receipt reader that digitizes items, tracks pantry inventory, and suggests budget-friendly recipes using AI.",
-        link: "https://github.com/sriram9573/GroceryCam"
+        link: "https://grocery-cam-app.vercel.app"
     },
     {
         title: "jobque.ai",
